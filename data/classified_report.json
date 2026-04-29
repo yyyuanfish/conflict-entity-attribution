@@ -1,0 +1,122 @@
+{
+  "input_files": [
+    "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/entities/categories_entities.jsonl",
+    "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/entities/navboxes_entities.jsonl",
+    "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/entities/wikidata_entities.jsonl"
+  ],
+  "loaded_rows": 4175,
+  "unique_qids": 4063,
+  "counts": {
+    "mixed": 447,
+    "party2": 2731,
+    "party1": 471,
+    "other": 414
+  },
+  "party1_qids": [
+    "Q159",
+    "Q15925436",
+    "Q16150196",
+    "Q16746854",
+    "Q16912926"
+  ],
+  "party2_qids": [
+    "Q212"
+  ],
+  "languages_scanned": [
+    "en",
+    "ru",
+    "uk"
+  ],
+  "other_threshold": 4,
+  "backend": {
+    "backend": "hybrid",
+    "enabled": true,
+    "artifact_dir": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/model_artifacts/attribution_xlmr",
+    "encoder_name": "xlm-roberta-base",
+    "max_length": 256,
+    "batch_size": 8,
+    "confidence_threshold": 0.55,
+    "fallback_to_rules": true,
+    "feature_schema_version": "v1",
+    "force_side_related_above": 0.8
+  },
+  "attribution_properties": [
+    "P27",
+    "P17",
+    "P495",
+    "P159",
+    "P131",
+    "P276",
+    "P19",
+    "P740",
+    "P551"
+  ],
+  "place_country_resolution": {
+    "country_property": "P17",
+    "admin_property": "P131",
+    "max_admin_depth": 3,
+    "place_properties": [
+      "P159",
+      "P131",
+      "P276",
+      "P19",
+      "P740",
+      "P551"
+    ],
+    "direct_country_properties": [
+      "P17",
+      "P27",
+      "P495"
+    ],
+    "batch_size": 80,
+    "sleep_seconds": 0.2
+  },
+  "output_labels": {
+    "enabled": true,
+    "field_name": "country_attribution",
+    "label_map": {
+      "party1": "Russia",
+      "party2": "Ukraine",
+      "mixed": "mixed",
+      "other": "other"
+    }
+  },
+  "legacy_output": {
+    "enabled": false,
+    "field_name": "legacy_attribution",
+    "label_map": {
+      "party1": "Russia",
+      "party2": "Ukraine",
+      "mixed": "mixed",
+      "other": "other"
+    }
+  },
+  "rule_baseline_counts": {
+    "mixed": 593,
+    "party2": 2437,
+    "party1": 469,
+    "other": 564
+  },
+  "report_label_lang": "en",
+  "other_country_top3": [
+    {
+      "qid": "Q183",
+      "label": "Germany",
+      "label_lang": "en",
+      "count": 30
+    },
+    {
+      "qid": "Q30",
+      "label": "United States",
+      "label_lang": "en",
+      "count": 25
+    },
+    {
+      "qid": "Q184",
+      "label": "Belarus",
+      "label_lang": "en",
+      "count": 13
+    }
+  ],
+  "other_country_unknown": 276
+}

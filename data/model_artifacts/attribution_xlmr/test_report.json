@@ -1,0 +1,139 @@
+{
+  "metrics": {
+    "macro_f1": 1.0,
+    "classification_report": {
+      "party1": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 6.0
+      },
+      "party2": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 3.0
+      },
+      "mixed": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "other": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 1.0
+      },
+      "accuracy": 1.0,
+      "macro avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 11.0
+      },
+      "weighted avg": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 11.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        6,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1
+      ]
+    ]
+  },
+  "known_gap_results": {
+    "Q107356545": {
+      "expected": "party1",
+      "predicted": "party1",
+      "correct": true,
+      "final_confidence": 0.8929560906097773
+    },
+    "Q111103866": {
+      "expected": "party1",
+      "predicted": "party1",
+      "correct": true,
+      "final_confidence": 0.5549365026373266
+    },
+    "Q111449823": {
+      "expected": "party1",
+      "predicted": "party1",
+      "correct": true,
+      "final_confidence": 0.8268612994050536
+    },
+    "Q111699282": {
+      "expected": "other",
+      "predicted": "other",
+      "correct": true,
+      "final_confidence": 0.9809182969025845
+    },
+    "Q113182796": {
+      "expected": "party1",
+      "predicted": "party1",
+      "correct": true,
+      "final_confidence": 0.7020113681355813
+    },
+    "Q114436433": {
+      "expected": "party2",
+      "predicted": "party2",
+      "correct": true,
+      "final_confidence": 0.8595765239280363
+    },
+    "Q116838551": {
+      "expected": "party2",
+      "predicted": "party2",
+      "correct": true,
+      "final_confidence": 0.7948164541942486
+    },
+    "Q131399616": {
+      "expected": "party1",
+      "predicted": "party1",
+      "correct": true,
+      "final_confidence": 0.802619037998179
+    },
+    "Q16389280": {
+      "expected": "party1",
+      "predicted": "party1",
+      "correct": true,
+      "final_confidence": 0.7070200922938856
+    },
+    "Q19356545": {
+      "expected": "party2",
+      "predicted": "party2",
+      "correct": true,
+      "final_confidence": 0.6961632905964544
+    },
+    "Q19887803": {
+      "expected": "mixed",
+      "predicted": "mixed",
+      "correct": true,
+      "final_confidence": 0.8844898364812098
+    }
+  },
+  "known_gap_accuracy": 1.0
+}

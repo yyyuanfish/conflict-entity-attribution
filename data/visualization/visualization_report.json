@@ -1,0 +1,1108 @@
+{
+  "sources": {
+    "files": {
+      "wikidata": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/entities/wikidata_entities.jsonl",
+      "navboxes": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/entities/navboxes_entities.jsonl",
+      "categories": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/entities/categories_entities.jsonl"
+    },
+    "sizes": {
+      "wikidata": 2723,
+      "navboxes": 131,
+      "categories": 1321,
+      "union": 4063
+    },
+    "overlap": {
+      "wd_nav": 17,
+      "wd_cat": 53,
+      "nav_cat": 53,
+      "all_three": 11
+    }
+  },
+  "classified": {
+    "file": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/classified_entities.jsonl",
+    "rows": 4063,
+    "attribution_counts": {
+      "mixed": 447,
+      "party2": 2731,
+      "party1": 471,
+      "other": 414
+    },
+    "source_bucket_counts": {
+      "nav_cat": 42,
+      "wd_only": 2664,
+      "cat_only": 1226,
+      "nav_only": 72,
+      "all_three": 11,
+      "wd_cat": 42,
+      "wd_nav": 6
+    },
+    "by_label_source_bucket": {
+      "mixed": {
+        "nav_cat": 22,
+        "wd_only": 105,
+        "cat_only": 258,
+        "all_three": 10,
+        "wd_cat": 14,
+        "nav_only": 34,
+        "wd_nav": 4
+      },
+      "party2": {
+        "wd_only": 2386,
+        "cat_only": 293,
+        "nav_cat": 14,
+        "wd_cat": 17,
+        "nav_only": 19,
+        "wd_nav": 2
+      },
+      "party1": {
+        "cat_only": 379,
+        "wd_only": 79,
+        "nav_cat": 3,
+        "wd_cat": 3,
+        "nav_only": 7
+      },
+      "other": {
+        "cat_only": 296,
+        "nav_only": 12,
+        "wd_only": 94,
+        "nav_cat": 3,
+        "wd_cat": 8,
+        "all_three": 1
+      }
+    },
+    "label_unique_qids": {
+      "mixed": 447,
+      "party2": 2731,
+      "party1": 471,
+      "other": 414
+    },
+    "language_coverage_nonempty_label_or_desc": {
+      "en": 1918,
+      "ru": 1517,
+      "uk": 3744
+    },
+    "wikipedia_page_language_overlap": {
+      "langs": [
+        "en",
+        "ru",
+        "uk"
+      ],
+      "set_sizes": {
+        "en": 1077,
+        "ru": 1146,
+        "uk": 3644
+      },
+      "venn_subsets": {
+        "en_only": 67,
+        "ru_only": 149,
+        "en_ru_only": 88,
+        "uk_only": 2522,
+        "en_uk_only": 213,
+        "ru_uk_only": 200,
+        "all_three": 709
+      },
+      "entity_count_with_any_language": 3948
+    },
+    "wikidata_label_language_overlap": {
+      "langs": [
+        "en",
+        "ru",
+        "uk"
+      ],
+      "set_sizes": {
+        "en": 1646,
+        "ru": 1406,
+        "uk": 3712
+      },
+      "venn_subsets": {
+        "en_only": 117,
+        "ru_only": 68,
+        "en_ru_only": 154,
+        "uk_only": 2203,
+        "en_uk_only": 325,
+        "ru_uk_only": 134,
+        "all_three": 1050
+      },
+      "entity_count_with_any_language": 4051
+    },
+    "hint_attribution": {
+      "labels": [
+        "party1",
+        "party2",
+        "mixed",
+        "other"
+      ],
+      "hints": [
+        "person",
+        "event",
+        "organization",
+        "policy",
+        "unknown"
+      ],
+      "counts": {
+        "party1": {
+          "person": 316,
+          "event": 0,
+          "organization": 10,
+          "policy": 1,
+          "unknown": 144
+        },
+        "party2": {
+          "person": 2348,
+          "event": 25,
+          "organization": 35,
+          "policy": 3,
+          "unknown": 320
+        },
+        "mixed": {
+          "person": 79,
+          "event": 39,
+          "organization": 12,
+          "policy": 1,
+          "unknown": 316
+        },
+        "other": {
+          "person": 47,
+          "event": 6,
+          "organization": 16,
+          "policy": 0,
+          "unknown": 345
+        }
+      },
+      "column_totals_by_hint": {
+        "person": 2790,
+        "event": 70,
+        "organization": 73,
+        "policy": 5,
+        "unknown": 1125
+      },
+      "row_totals_by_attribution": {
+        "party1": 471,
+        "party2": 2731,
+        "mixed": 447,
+        "other": 414
+      },
+      "cell_percent_of_hint_total": {
+        "party1": {
+          "person": 11.32616487455197,
+          "event": 0.0,
+          "organization": 13.698630136986301,
+          "policy": 20.0,
+          "unknown": 12.8
+        },
+        "party2": {
+          "person": 84.15770609318996,
+          "event": 35.714285714285715,
+          "organization": 47.945205479452056,
+          "policy": 60.0,
+          "unknown": 28.444444444444443
+        },
+        "mixed": {
+          "person": 2.8315412186379927,
+          "event": 55.714285714285715,
+          "organization": 16.438356164383563,
+          "policy": 20.0,
+          "unknown": 28.08888888888889
+        },
+        "other": {
+          "person": 1.6845878136200716,
+          "event": 8.571428571428571,
+          "organization": 21.91780821917808,
+          "policy": 0.0,
+          "unknown": 30.666666666666668
+        }
+      },
+      "cell_percent_of_row_total": {
+        "party1": {
+          "person": 67.09129511677283,
+          "event": 0.0,
+          "organization": 2.1231422505307855,
+          "policy": 0.21231422505307856,
+          "unknown": 30.573248407643312
+        },
+        "party2": {
+          "person": 85.9758330281948,
+          "event": 0.9154155986818016,
+          "organization": 1.281581838154522,
+          "policy": 0.10984987184181619,
+          "unknown": 11.717319663127059
+        },
+        "mixed": {
+          "person": 17.67337807606264,
+          "event": 8.724832214765101,
+          "organization": 2.684563758389262,
+          "policy": 0.22371364653243847,
+          "unknown": 70.69351230425056
+        },
+        "other": {
+          "person": 11.352657004830919,
+          "event": 1.4492753623188406,
+          "organization": 3.864734299516908,
+          "policy": 0.0,
+          "unknown": 83.33333333333333
+        }
+      },
+      "hint_extraction": {
+        "method": "effective_hint",
+        "description": "Uses source.hint and _sources[*].hint; prefers most frequent non-unknown hint per entity."
+      },
+      "note": "Provides both column-normalized and row-normalized cell percentages."
+    },
+    "hint_attribution_by_source": {
+      "wikidata": {
+        "labels": [
+          "party1",
+          "party2",
+          "mixed",
+          "other"
+        ],
+        "hints": [
+          "person",
+          "event",
+          "organization",
+          "unknown"
+        ],
+        "counts": {
+          "party1": {
+            "person": 57,
+            "event": 0,
+            "organization": 1,
+            "unknown": 24
+          },
+          "party2": {
+            "person": 2329,
+            "event": 2,
+            "organization": 16,
+            "unknown": 58
+          },
+          "mixed": {
+            "person": 49,
+            "event": 12,
+            "organization": 4,
+            "unknown": 68
+          },
+          "other": {
+            "person": 25,
+            "event": 0,
+            "organization": 2,
+            "unknown": 76
+          }
+        },
+        "column_totals_by_hint": {
+          "person": 2460,
+          "event": 14,
+          "organization": 23,
+          "unknown": 226
+        },
+        "row_totals_by_attribution": {
+          "party1": 82,
+          "party2": 2405,
+          "mixed": 133,
+          "other": 103
+        },
+        "cell_percent_of_hint_total": {
+          "party1": {
+            "person": 2.317073170731707,
+            "event": 0.0,
+            "organization": 4.3478260869565215,
+            "unknown": 10.619469026548673
+          },
+          "party2": {
+            "person": 94.67479674796748,
+            "event": 14.285714285714286,
+            "organization": 69.56521739130434,
+            "unknown": 25.663716814159294
+          },
+          "mixed": {
+            "person": 1.991869918699187,
+            "event": 85.71428571428571,
+            "organization": 17.391304347826086,
+            "unknown": 30.088495575221238
+          },
+          "other": {
+            "person": 1.016260162601626,
+            "event": 0.0,
+            "organization": 8.695652173913043,
+            "unknown": 33.6283185840708
+          }
+        },
+        "cell_percent_of_row_total": {
+          "party1": {
+            "person": 69.51219512195122,
+            "event": 0.0,
+            "organization": 1.2195121951219512,
+            "unknown": 29.26829268292683
+          },
+          "party2": {
+            "person": 96.83991683991684,
+            "event": 0.08316008316008316,
+            "organization": 0.6652806652806653,
+            "unknown": 2.4116424116424118
+          },
+          "mixed": {
+            "person": 36.8421052631579,
+            "event": 9.022556390977444,
+            "organization": 3.007518796992481,
+            "unknown": 51.12781954887218
+          },
+          "other": {
+            "person": 24.271844660194176,
+            "event": 0.0,
+            "organization": 1.941747572815534,
+            "unknown": 73.7864077669903
+          }
+        },
+        "hint_extraction": {
+          "method": "effective_hint",
+          "description": "Uses source.hint and _sources[*].hint; prefers most frequent non-unknown hint per entity."
+        },
+        "note": "Provides both column-normalized and row-normalized cell percentages."
+      },
+      "navboxes": {
+        "labels": [
+          "party1",
+          "party2",
+          "mixed",
+          "other"
+        ],
+        "hints": [
+          "event",
+          "organization",
+          "unknown"
+        ],
+        "counts": {
+          "party1": {
+            "event": 0,
+            "organization": 0,
+            "unknown": 10
+          },
+          "party2": {
+            "event": 17,
+            "organization": 0,
+            "unknown": 18
+          },
+          "mixed": {
+            "event": 30,
+            "organization": 2,
+            "unknown": 38
+          },
+          "other": {
+            "event": 1,
+            "organization": 0,
+            "unknown": 15
+          }
+        },
+        "column_totals_by_hint": {
+          "event": 48,
+          "organization": 2,
+          "unknown": 81
+        },
+        "row_totals_by_attribution": {
+          "party1": 10,
+          "party2": 35,
+          "mixed": 70,
+          "other": 16
+        },
+        "cell_percent_of_hint_total": {
+          "party1": {
+            "event": 0.0,
+            "organization": 0.0,
+            "unknown": 12.345679012345679
+          },
+          "party2": {
+            "event": 35.416666666666664,
+            "organization": 0.0,
+            "unknown": 22.22222222222222
+          },
+          "mixed": {
+            "event": 62.5,
+            "organization": 100.0,
+            "unknown": 46.91358024691358
+          },
+          "other": {
+            "event": 2.0833333333333335,
+            "organization": 0.0,
+            "unknown": 18.51851851851852
+          }
+        },
+        "cell_percent_of_row_total": {
+          "party1": {
+            "event": 0.0,
+            "organization": 0.0,
+            "unknown": 100.0
+          },
+          "party2": {
+            "event": 48.57142857142857,
+            "organization": 0.0,
+            "unknown": 51.42857142857143
+          },
+          "mixed": {
+            "event": 42.857142857142854,
+            "organization": 2.857142857142857,
+            "unknown": 54.285714285714285
+          },
+          "other": {
+            "event": 6.25,
+            "organization": 0.0,
+            "unknown": 93.75
+          }
+        },
+        "hint_extraction": {
+          "method": "effective_hint",
+          "description": "Uses source.hint and _sources[*].hint; prefers most frequent non-unknown hint per entity."
+        },
+        "note": "Provides both column-normalized and row-normalized cell percentages."
+      },
+      "categories": {
+        "labels": [
+          "party1",
+          "party2",
+          "mixed",
+          "other"
+        ],
+        "hints": [
+          "person",
+          "event",
+          "organization",
+          "policy",
+          "unknown"
+        ],
+        "counts": {
+          "party1": {
+            "person": 260,
+            "event": 0,
+            "organization": 9,
+            "policy": 1,
+            "unknown": 115
+          },
+          "party2": {
+            "person": 22,
+            "event": 11,
+            "organization": 20,
+            "policy": 3,
+            "unknown": 268
+          },
+          "mixed": {
+            "person": 30,
+            "event": 13,
+            "organization": 10,
+            "policy": 1,
+            "unknown": 250
+          },
+          "other": {
+            "person": 22,
+            "event": 5,
+            "organization": 14,
+            "policy": 0,
+            "unknown": 267
+          }
+        },
+        "column_totals_by_hint": {
+          "person": 334,
+          "event": 29,
+          "organization": 53,
+          "policy": 5,
+          "unknown": 900
+        },
+        "row_totals_by_attribution": {
+          "party1": 385,
+          "party2": 324,
+          "mixed": 304,
+          "other": 308
+        },
+        "cell_percent_of_hint_total": {
+          "party1": {
+            "person": 77.8443113772455,
+            "event": 0.0,
+            "organization": 16.9811320754717,
+            "policy": 20.0,
+            "unknown": 12.777777777777779
+          },
+          "party2": {
+            "person": 6.586826347305389,
+            "event": 37.93103448275862,
+            "organization": 37.735849056603776,
+            "policy": 60.0,
+            "unknown": 29.77777777777778
+          },
+          "mixed": {
+            "person": 8.982035928143713,
+            "event": 44.827586206896555,
+            "organization": 18.867924528301888,
+            "policy": 20.0,
+            "unknown": 27.77777777777778
+          },
+          "other": {
+            "person": 6.586826347305389,
+            "event": 17.24137931034483,
+            "organization": 26.41509433962264,
+            "policy": 0.0,
+            "unknown": 29.666666666666668
+          }
+        },
+        "cell_percent_of_row_total": {
+          "party1": {
+            "person": 67.53246753246754,
+            "event": 0.0,
+            "organization": 2.3376623376623376,
+            "policy": 0.2597402597402597,
+            "unknown": 29.87012987012987
+          },
+          "party2": {
+            "person": 6.790123456790123,
+            "event": 3.3950617283950617,
+            "organization": 6.172839506172839,
+            "policy": 0.9259259259259259,
+            "unknown": 82.71604938271605
+          },
+          "mixed": {
+            "person": 9.868421052631579,
+            "event": 4.276315789473684,
+            "organization": 3.289473684210526,
+            "policy": 0.32894736842105265,
+            "unknown": 82.23684210526316
+          },
+          "other": {
+            "person": 7.142857142857143,
+            "event": 1.6233766233766234,
+            "organization": 4.545454545454546,
+            "policy": 0.0,
+            "unknown": 86.68831168831169
+          }
+        },
+        "hint_extraction": {
+          "method": "effective_hint",
+          "description": "Uses source.hint and _sources[*].hint; prefers most frequent non-unknown hint per entity."
+        },
+        "note": "Provides both column-normalized and row-normalized cell percentages."
+      }
+    },
+    "unknown_hint_analysis": {
+      "reason_counts_overall": {
+        "explicit_unknown_only": 1125
+      },
+      "reason_counts_by_attribution": {
+        "mixed": {
+          "explicit_unknown_only": 316
+        },
+        "party2": {
+          "explicit_unknown_only": 320
+        },
+        "party1": {
+          "explicit_unknown_only": 144
+        },
+        "other": {
+          "explicit_unknown_only": 345
+        }
+      },
+      "reason_counts_by_source": {
+        "navboxes": {
+          "explicit_unknown_only": 81
+        },
+        "categories": {
+          "explicit_unknown_only": 900
+        },
+        "wikidata": {
+          "explicit_unknown_only": 226
+        }
+      },
+      "reason_counts_by_source_and_attribution": {
+        "wikidata": {
+          "mixed": {
+            "explicit_unknown_only": 68
+          },
+          "other": {
+            "explicit_unknown_only": 76
+          },
+          "party2": {
+            "explicit_unknown_only": 58
+          },
+          "party1": {
+            "explicit_unknown_only": 24
+          }
+        },
+        "navboxes": {
+          "mixed": {
+            "explicit_unknown_only": 38
+          },
+          "other": {
+            "explicit_unknown_only": 15
+          },
+          "party2": {
+            "explicit_unknown_only": 18
+          },
+          "party1": {
+            "explicit_unknown_only": 10
+          }
+        },
+        "categories": {
+          "mixed": {
+            "explicit_unknown_only": 250
+          },
+          "party2": {
+            "explicit_unknown_only": 268
+          },
+          "party1": {
+            "explicit_unknown_only": 115
+          },
+          "other": {
+            "explicit_unknown_only": 267
+          }
+        }
+      },
+      "group_counts_overall": {
+        "true_unknown": 1125
+      },
+      "group_counts_by_attribution": {
+        "mixed": {
+          "true_unknown": 316
+        },
+        "party2": {
+          "true_unknown": 320
+        },
+        "party1": {
+          "true_unknown": 144
+        },
+        "other": {
+          "true_unknown": 345
+        }
+      },
+      "group_counts_by_source": {
+        "navboxes": {
+          "true_unknown": 81
+        },
+        "categories": {
+          "true_unknown": 900
+        },
+        "wikidata": {
+          "true_unknown": 226
+        }
+      },
+      "group_counts_by_source_and_attribution": {
+        "wikidata": {
+          "mixed": {
+            "true_unknown": 68
+          },
+          "other": {
+            "true_unknown": 76
+          },
+          "party2": {
+            "true_unknown": 58
+          },
+          "party1": {
+            "true_unknown": 24
+          }
+        },
+        "navboxes": {
+          "mixed": {
+            "true_unknown": 38
+          },
+          "other": {
+            "true_unknown": 15
+          },
+          "party2": {
+            "true_unknown": 18
+          },
+          "party1": {
+            "true_unknown": 10
+          }
+        },
+        "categories": {
+          "mixed": {
+            "true_unknown": 250
+          },
+          "party2": {
+            "true_unknown": 268
+          },
+          "party1": {
+            "true_unknown": 115
+          },
+          "other": {
+            "true_unknown": 267
+          }
+        }
+      },
+      "reason_definitions": {
+        "missing_source_metadata": "No source metadata dictionaries were found for the entity.",
+        "missing_hint_metadata": "Source metadata exists but 'hint' key is absent.",
+        "blank_hint_value": "Hint key exists but values are blank/null.",
+        "explicit_unknown_only": "Hint values exist and all normalize to 'unknown'.",
+        "mixed_known_and_unknown": "Both known hints and unknown hints are present.",
+        "has_known_hint_only": "Known hints are present and no unknown hint values are used."
+      },
+      "group_definitions": {
+        "missing_info": "Unknown is caused by missing source/hint metadata.",
+        "true_unknown": "Unknown is explicitly provided by source metadata.",
+        "mixed_known_unknown": "Known and unknown hint values appear together.",
+        "known_hint": "Known hint values only (normally not counted as unknown).",
+        "other": "Any reason not covered above."
+      },
+      "focus_for_interpretation": [
+        "Use missing_info vs true_unknown to separate metadata gaps from real unknown entities.",
+        "Source-level group counts help identify which harvester introduces unknown dilution."
+      ]
+    },
+    "unknown_hint_class_analysis": {
+      "label_lang": "en",
+      "top_n": 10,
+      "overall": {
+        "unknown_entity_count": 1125,
+        "entities_with_no_instance_of": 182,
+        "unique_class_count": 519,
+        "instance_assignment_total": 1210,
+        "top_classes": [
+          {
+            "qid": "Q13406463",
+            "label": "Wikimedia list article",
+            "display": "Wikimedia list article (Q13406463)",
+            "count": 130
+          },
+          {
+            "qid": "Q104841013",
+            "label": "hromada",
+            "display": "hromada (Q104841013)",
+            "count": 25
+          },
+          {
+            "qid": "Q79913",
+            "label": "non-governmental organization",
+            "display": "non-governmental organization (Q79913)",
+            "count": 25
+          },
+          {
+            "qid": "Q17524420",
+            "label": "aspect of history",
+            "display": "aspect of history (Q17524420)",
+            "count": 22
+          },
+          {
+            "qid": "Q1330251",
+            "label": "United Nations General Assembly resolution",
+            "display": "United Nations General Assembly resolution (Q1330251)",
+            "count": 21
+          },
+          {
+            "qid": "Q21191270",
+            "label": "television series episode",
+            "display": "television series episode (Q21191270)",
+            "count": 21
+          },
+          {
+            "qid": "Q111034471",
+            "label": "missile strike",
+            "display": "missile strike (Q111034471)",
+            "count": 19
+          },
+          {
+            "qid": "Q7278",
+            "label": "political party",
+            "display": "political party (Q7278)",
+            "count": 18
+          },
+          {
+            "qid": "Q2001676",
+            "label": "offensive",
+            "display": "offensive (Q2001676)",
+            "count": 18
+          },
+          {
+            "qid": "Q17928402",
+            "label": "blog post",
+            "display": "blog post (Q17928402)",
+            "count": 16
+          }
+        ]
+      },
+      "by_source": {
+        "wikidata": {
+          "unknown_entity_count": 226,
+          "entities_with_no_instance_of": 22,
+          "unique_class_count": 119,
+          "instance_assignment_total": 249,
+          "top_classes": [
+            {
+              "qid": "Q13406463",
+              "label": "Wikimedia list article",
+              "display": "Wikimedia list article (Q13406463)",
+              "count": 28
+            },
+            {
+              "qid": "Q21191270",
+              "label": "television series episode",
+              "display": "television series episode (Q21191270)",
+              "count": 20
+            },
+            {
+              "qid": "Q17928402",
+              "label": "blog post",
+              "display": "blog post (Q17928402)",
+              "count": 16
+            },
+            {
+              "qid": "Q79913",
+              "label": "non-governmental organization",
+              "display": "non-governmental organization (Q79913)",
+              "count": 16
+            },
+            {
+              "qid": "Q18487055",
+              "label": "missile model",
+              "display": "missile model (Q18487055)",
+              "count": 6
+            },
+            {
+              "qid": "Q191067",
+              "label": "article",
+              "display": "article (Q191067)",
+              "count": 5
+            },
+            {
+              "qid": "Q111034471",
+              "label": "missile strike",
+              "display": "missile strike (Q111034471)",
+              "count": 4
+            },
+            {
+              "qid": "Q678146",
+              "label": "bombardment",
+              "display": "bombardment (Q678146)",
+              "count": 4
+            },
+            {
+              "qid": "Q11424",
+              "label": "film",
+              "display": "film (Q11424)",
+              "count": 4
+            },
+            {
+              "qid": "Q467011",
+              "label": "invasion",
+              "display": "invasion (Q467011)",
+              "count": 3
+            }
+          ]
+        },
+        "navboxes": {
+          "unknown_entity_count": 81,
+          "entities_with_no_instance_of": 3,
+          "unique_class_count": 73,
+          "instance_assignment_total": 108,
+          "top_classes": [
+            {
+              "qid": "Q18340550",
+              "label": "Wikimedia timeline",
+              "display": "Wikimedia timeline (Q18340550)",
+              "count": 8
+            },
+            {
+              "qid": "Q2001676",
+              "label": "offensive",
+              "display": "offensive (Q2001676)",
+              "count": 5
+            },
+            {
+              "qid": "Q350604",
+              "label": "armed conflict",
+              "display": "armed conflict (Q350604)",
+              "count": 4
+            },
+            {
+              "qid": "Q273120",
+              "label": "protest",
+              "display": "protest (Q273120)",
+              "count": 3
+            },
+            {
+              "qid": "Q3002150",
+              "label": "aircraft crash",
+              "display": "aircraft crash (Q3002150)",
+              "count": 3
+            },
+            {
+              "qid": "Q5176896",
+              "label": "counteroffensive",
+              "display": "counteroffensive (Q5176896)",
+              "count": 3
+            },
+            {
+              "qid": "Q678146",
+              "label": "bombardment",
+              "display": "bombardment (Q678146)",
+              "count": 3
+            },
+            {
+              "qid": "Q686984",
+              "label": "civil disorder",
+              "display": "civil disorder (Q686984)",
+              "count": 3
+            },
+            {
+              "qid": "Q5791104",
+              "label": "international crisis",
+              "display": "international crisis (Q5791104)",
+              "count": 2
+            },
+            {
+              "qid": "Q4071928",
+              "label": "cyberattack",
+              "display": "cyberattack (Q4071928)",
+              "count": 2
+            }
+          ]
+        },
+        "categories": {
+          "unknown_entity_count": 900,
+          "entities_with_no_instance_of": 163,
+          "unique_class_count": 455,
+          "instance_assignment_total": 966,
+          "top_classes": [
+            {
+              "qid": "Q13406463",
+              "label": "Wikimedia list article",
+              "display": "Wikimedia list article (Q13406463)",
+              "count": 104
+            },
+            {
+              "qid": "Q104841013",
+              "label": "hromada",
+              "display": "hromada (Q104841013)",
+              "count": 25
+            },
+            {
+              "qid": "Q17524420",
+              "label": "aspect of history",
+              "display": "aspect of history (Q17524420)",
+              "count": 22
+            },
+            {
+              "qid": "Q1330251",
+              "label": "United Nations General Assembly resolution",
+              "display": "United Nations General Assembly resolution (Q1330251)",
+              "count": 21
+            },
+            {
+              "qid": "Q7278",
+              "label": "political party",
+              "display": "political party (Q7278)",
+              "count": 18
+            },
+            {
+              "qid": "Q111034471",
+              "label": "missile strike",
+              "display": "missile strike (Q111034471)",
+              "count": 16
+            },
+            {
+              "qid": "Q2001676",
+              "label": "offensive",
+              "display": "offensive (Q2001676)",
+              "count": 13
+            },
+            {
+              "qid": "Q79913",
+              "label": "non-governmental organization",
+              "display": "non-governmental organization (Q79913)",
+              "count": 13
+            },
+            {
+              "qid": "Q188686",
+              "label": "military occupation",
+              "display": "military occupation (Q188686)",
+              "count": 12
+            },
+            {
+              "qid": "Q1190554",
+              "label": "occurrence",
+              "display": "occurrence (Q1190554)",
+              "count": 12
+            }
+          ]
+        }
+      }
+    }
+  },
+  "visualization_config": {
+    "language_order": [
+      "en",
+      "ru",
+      "uk"
+    ],
+    "attribution_display_names": {
+      "party1": "Russia",
+      "party2": "Ukraine",
+      "mixed": "mixed",
+      "other": "other"
+    },
+    "source_display_names": {
+      "wikidata": "Wikidata",
+      "navboxes": "Wikipedia navboxes",
+      "categories": "Wikipedia categories"
+    },
+    "venn": {
+      "enabled": true,
+      "global": true,
+      "per_label": true,
+      "source_labels": [
+        "Wikidata",
+        "Wikipedia navboxes",
+        "Wikipedia categories"
+      ]
+    }
+  },
+  "entity_files": {
+    "wikidata": "wikidata_entities.jsonl",
+    "navboxes": "navboxes_entities.jsonl",
+    "categories": "categories_entities.jsonl"
+  },
+  "fallback_config": {
+    "field_name": "legacy_attribution",
+    "to_internal": {
+      "mixed": "mixed",
+      "other": "other"
+    }
+  },
+  "outputs": {
+    "hint_attribution_csv": {
+      "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table.csv",
+      "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_row_normalized.csv"
+    },
+    "hint_attribution_csv_by_source": {
+      "wikidata": {
+        "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_wikidata.csv",
+        "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_wikidata_row_normalized.csv"
+      },
+      "navboxes": {
+        "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_navboxes.csv",
+        "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_navboxes_row_normalized.csv"
+      },
+      "categories": {
+        "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_categories.csv",
+        "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_table_categories_row_normalized.csv"
+      }
+    },
+    "hint_attribution_heatmap": {
+      "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap.png",
+      "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_row_normalized.png"
+    },
+    "hint_attribution_heatmap_by_source": {
+      "wikidata": {
+        "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_wikidata.png",
+        "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_wikidata_row_normalized.png"
+      },
+      "navboxes": {
+        "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_navboxes.png",
+        "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_navboxes_row_normalized.png"
+      },
+      "categories": {
+        "column": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_categories.png",
+        "row": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/hint_attribution_heatmap_categories_row_normalized.png"
+      }
+    },
+    "language_overlap_venn": {
+      "wikipedia_pages": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/venn_wikipedia_pages_by_language.png",
+      "wikidata_labels": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/venn_wikidata_labels_by_language.png"
+    },
+    "unknown_hint_plot": "/Users/yuanyu/Desktop/Russia_Ukrain_War/conflict-entity-attribution/data/visualization/unknown_hint_reason_counts.png"
+  },
+  "note": "Uses attribution field when present; fallback field is config-driven."
+}

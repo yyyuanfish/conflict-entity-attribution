@@ -1,0 +1,7 @@
+{
+  "train_rows": 2684,
+  "dev_rows": 0,
+  "artifact_dir": "conflict-entity-attribution/data/model_artifacts/attribution_xlmr",
+  "encoder_name": "xlm-roberta-base",
+  "metrics": {}
+}

@@ -1,0 +1,27 @@
+{
+  "input_classified": "conflict-entity-attribution/data/classified_entities.jsonl",
+  "gold_labels_count": 33,
+  "weak_labels_count": 2651,
+  "written_counts": {
+    "train": 2651,
+    "dev": 22,
+    "test": 11
+  },
+  "label_source_counts": {
+    "researcher_gold": 33,
+    "rule_baseline": 2651
+  },
+  "known_gap_qids": [
+    "Q107356545",
+    "Q111103866",
+    "Q111449823",
+    "Q111699282",
+    "Q113182796",
+    "Q114436433",
+    "Q116838551",
+    "Q131399616",
+    "Q16389280",
+    "Q19356545",
+    "Q19887803"
+  ]
+}

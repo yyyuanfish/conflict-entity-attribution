@@ -1,0 +1,6 @@
+{
+  "encoder_name": "xlm-roberta-base",
+  "max_length": 256,
+  "batch_size": 8,
+  "feature_schema_version": "v1"
+}

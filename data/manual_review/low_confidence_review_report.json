@@ -1,0 +1,23 @@
+{
+  "input_count": 4063,
+  "selected_count": 80,
+  "threshold": 0.75,
+  "per_label": 20,
+  "input_label_counts": {
+    "mixed": 447,
+    "party2": 2731,
+    "party1": 471,
+    "other": 414
+  },
+  "selected_label_counts": {
+    "party1": 20,
+    "party2": 20,
+    "mixed": 20,
+    "other": 20
+  },
+  "selected_reason_counts": {
+    "below_threshold": 80,
+    "rule_fallback": 53,
+    "model_rule_disagreement": 20
+  }
+}

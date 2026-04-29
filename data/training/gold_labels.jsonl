@@ -1,0 +1,33 @@
+{"qid":"Q100605773","label":"party2","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q105038767","label":"party1","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q107356545","label":"party1","source":"researcher_gold","regression_required":true,"notes":"Black Sea place evidence resolves to both Russia and Ukraine; location alone should not force mixed."}
+{"qid":"Q108306133","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q110254389","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111011730","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111014380","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111014904","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111015252","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111015860","label":"party2","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111103866","label":"party1","source":"researcher_gold","regression_required":true,"notes":"Symbol entity; textual co-mention of Russia and Ukraine should not flatten into mixed."}
+{"qid":"Q111104576","label":"party2","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111134609","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111148178","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111195201","label":"other","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111362750","label":"other","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q111449823","label":"party1","source":"researcher_gold","regression_required":true,"notes":"Pro-Russian separatist affiliation is more important than war-topic mention."}
+{"qid":"Q111699282","label":"other","source":"researcher_gold","regression_required":true,"notes":"Third-country response page; should resolve to other rather than mixed."}
+{"qid":"Q112898425","label":"party1","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q113182796","label":"party1","source":"researcher_gold","regression_required":true,"notes":"Strong Russian structured evidence should outweigh weak Ukraine topic mention."}
+{"qid":"Q113687154","label":"party1","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q114344966","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q114436433","label":"party2","source":"researcher_gold","regression_required":true,"notes":"Ukrainian person; cross-language war phrase causes spurious Russian text hit."}
+{"qid":"Q114565965","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q114738445","label":"party2","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q114825840","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q116838551","label":"party2","source":"researcher_gold","regression_required":true,"notes":"Sparse person record; needs model generalization from name/title/context rather than rule default."}
+{"qid":"Q125208615","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q128686808","label":"mixed","source":"researcher_gold","regression_required":false,"notes":null}
+{"qid":"Q131399616","label":"party1","source":"researcher_gold","regression_required":true,"notes":"Person with Russia nationality but mixed birthplace/admin signals; primary affiliation matters more than secondary geography."}
+{"qid":"Q16389280","label":"party1","source":"researcher_gold","regression_required":true,"notes":"Proxy / separatist armed formation; should align with party1 rather than literal mixed country signals."}
+{"qid":"Q19356545","label":"party2","source":"researcher_gold","regression_required":true,"notes":"Birthplace-only evidence is not enough for person-side attribution."}
+{"qid":"Q19887803","label":"mixed","source":"researcher_gold","regression_required":true,"notes":"Conflict event; single-side location evidence should not collapse to party2."}
